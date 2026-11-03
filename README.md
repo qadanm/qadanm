@@ -62,14 +62,14 @@ ChatOBD2 turns an OBD2 scan into ranked, plain-language causes. A deterministic 
 <p align="center">
   <a href="https://qadan.co/work/#gh-light-mode-only">
     <picture>
-      <source media="(max-width: 1100px)" srcset="assets/qadan-open-source-mobile-light.jpg?v=20261026">
-      <img src="assets/qadan-open-source-light.jpg?v=20261026" alt="elmulator and vinplain project posters." width="880">
+      <source media="(max-width: 1100px)" srcset="assets/qadan-open-source-mobile-light.jpg?v=20261103">
+      <img src="assets/qadan-open-source-light.jpg?v=20261103" alt="elmulator, vinplain, and OpenCode Smart Router project posters." width="880">
     </picture>
   </a>
   <a href="https://qadan.co/work/#gh-dark-mode-only">
     <picture>
-      <source media="(max-width: 1100px)" srcset="assets/qadan-open-source-mobile-dark.jpg?v=20261026">
-      <img src="assets/qadan-open-source-dark.jpg?v=20261026" alt="elmulator and vinplain project posters." width="880">
+      <source media="(max-width: 1100px)" srcset="assets/qadan-open-source-mobile-dark.jpg?v=20261103">
+      <img src="assets/qadan-open-source-dark.jpg?v=20261103" alt="elmulator, vinplain, and OpenCode Smart Router project posters." width="880">
     </picture>
   </a>
 </p>
@@ -89,6 +89,14 @@ The iOS Simulator has no radio, and Apple does not let you mock a peripheral, so
 Reads the public record for a VIN: factory decode, NHTSA recalls and complaints, crash ratings, and EPA fuel economy. Three public data sources, zero runtime dependencies, 34 tests. MIT.
 
 [npm](https://www.npmjs.com/package/vinplain) · [Website](https://qadanm.github.io/vinplain/) · [Repository](https://github.com/qadanm/vinplain) · [Case study](https://qadan.co/work/vinplain/)
+
+### OpenCode Smart Router
+
+<sub>Open source · TypeScript · MIT</sub>
+
+Every other router prices a request as tokens times dollars per million, which is the wrong model for a subscription. Smart Router models the windows you actually bought, and prices allowance that is about to expire near its probability of being wasted, so a pool that resets in forty minutes gets spent instead of lost. Classification is local in about a millisecond; eligibility runs before cost; and a refusal outlives the probe that produced it. 491 tests, and a mutation harness that reverts each of 62 safety properties to prove the tests guard anything.
+
+[Repository](https://github.com/qadanm/opencode-smart-router) · [Landing page](https://qadanm.github.io/opencode-smart-router/) · [Case study](https://qadan.co/work/smart-router/)
 
 ## Platform work
 

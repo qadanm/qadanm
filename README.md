@@ -74,6 +74,18 @@ ChatOBD2 turns an OBD2 scan into ranked, plain-language causes. A deterministic 
   </a>
 </p>
 
+### Wayhearth
+
+<sub>Open source · TypeScript · MIT</sub>
+
+<p align="center">
+  <a href="https://qadan.co/work/wayhearth/"><img src="https://qadan.co/og/wayhearth.jpg" alt="Wayhearth poster: a stone doorway opens onto a lake, beside the Wayhearth wordmark." width="720"></a>
+</p>
+
+I built Wayhearth to give travelers, hosts, and friends distinct views of the same plan. A link can cover one stop, take RSVPs, and show a time change when the organizer publishes it. The app runs on Node and SQLite. Each installation can set its own language, and the typed SDK reads the same scoped view as the recipient’s link.
+
+[Repository](https://github.com/qadanm/wayhearth) · [Demo](https://qadanm.github.io/wayhearth/demo.html) · [Case study](https://qadan.co/work/wayhearth/)
+
 ### elmulator
 
 <sub>Open source · Swift + Python · MIT</sub>

@@ -74,6 +74,20 @@ ChatOBD2 turns an OBD2 scan into ranked, plain-language causes. A deterministic 
   </a>
 </p>
 
+### Repnotch
+
+<sub>Open source · Next.js · PostgreSQL · MIT · Web beta</sub>
+
+<p align="center">
+  <a href="https://qadan.co/work/repnotch/"><img src="assets/repnotch.jpg" alt="Repnotch shows my example leg press by the window, with its seat setting and next available pin." width="720"></a>
+</p>
+
+I built Repnotch because “leg press” only answers half the question. I wanted to remember **which one**, where I set the seat, and what I lifted last time. I adapted GymCoach around that routine, with a one-tap set log, a way to come back to a busy machine, and a clear signal when a workout is still waiting to sync.
+
+It's free to run on your own server. You can try a sample workout without an account.
+
+[Try the demo](https://qadanm.github.io/repnotch/) · [Source](https://github.com/qadanm/repnotch) · [Case study](https://qadan.co/work/repnotch/) · [Self-host](https://github.com/qadanm/repnotch/blob/main/docs/repnotch/self-host.md)
+
 ### Wayhearth
 
 <sub>Open source · TypeScript · MIT</sub>

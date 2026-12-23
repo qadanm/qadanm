@@ -76,17 +76,17 @@ ChatOBD2 turns an OBD2 scan into ranked, plain-language causes. A deterministic 
 
 ### Repnotch
 
-<sub>Open source · Next.js · PostgreSQL · MIT · Web beta</sub>
+**Track your machine workouts.** <sub>Next.js · PostgreSQL · MIT · Web beta</sub>
 
 <p align="center">
-  <a href="https://qadan.co/work/repnotch/"><img src="assets/repnotch.jpg" alt="Repnotch shows my example leg press by the window, with its seat setting and next available pin." width="720"></a>
+  <a href="https://qadan.co/work/repnotch/"><img src="assets/repnotch.jpg?v=workouts" alt="Repnotch. Log sets, time your rest and see your progress." width="720"></a>
 </p>
 
-I built Repnotch because “leg press” only answers half the question. I wanted to remember **which one**, where I set the seat, and what I lifted last time. I adapted GymCoach around that routine, with a one-tap set log, a way to come back to a busy machine, and a clear signal when a workout is still waiting to sync.
+I prefer machines at the gym. I built **Repnotch** so I can open my workout, see what to do next and log a set with one thumb. It times my rest and shows what I lifted last time, right down to the reps.
 
-It's free to run on your own server. You can try a sample workout without an account.
+I started with GymCoach and built the machine workout experience around my own routine. Anyone can [try a sample workout](https://qadanm.github.io/repnotch/) without an account. The full app is free to run on your own server.
 
-[Try the demo](https://qadanm.github.io/repnotch/) · [Source](https://github.com/qadanm/repnotch) · [Case study](https://qadan.co/work/repnotch/) · [Self-host](https://github.com/qadanm/repnotch/blob/main/docs/repnotch/self-host.md)
+[Source](https://github.com/qadanm/repnotch) · [Case study](https://qadan.co/work/repnotch/) · [Self-host](https://github.com/qadanm/repnotch/blob/main/docs/repnotch/self-host.md)
 
 ### Wayhearth
 
